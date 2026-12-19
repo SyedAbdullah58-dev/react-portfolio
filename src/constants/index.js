@@ -1,84 +1,137 @@
+import { FaLinkedin, FaGithub, FaInstagram } from "react-icons/fa";
+import { FaXTwitter, FaUpwork } from "react-icons/fa6";
+import { SiFiverr } from "react-icons/si";
+
 import project1 from "../assets/projects/web1.jpg";
 import project2 from "../assets/projects/s5.jpg";
 import project3 from "../assets/JobsPage.jpg";
-import project4 from "../assets/rest_api_dotnetcore.jpg";
 
-export const HERO_CONTENT = `Passionate software engineer with a knack for building cutting-edge applications using the latest technologies. With expertise in C#, Dart, Flutter, .NET Core, and SQL Server, I bring a wealth of knowledge to every project I undertake. Whether it's developing robust backend systems or creating engaging user interfaces, I'm always up for a challenge.
+export const NAV_LINKS = [
+  { href: "#about", label: "About" },
+  { href: "#skills", label: "Skills" },
+  { href: "#experience", label: "Experience" },
+  { href: "#projects", label: "Projects" },
+  { href: "#hire", label: "Hire Me" },
+  { href: "#contact", label: "Contact" },
+];
 
-I take pride in writing clean, efficient code that delivers the best possible performance.As a skilled problem-solver and team player, I thrive in collaborative environments and enjoy working with cross-functional teams to deliver exceptional results. With a track record of delivering high-quality work on time and on budget, I'm confident in my ability to meet and exceed your expectations.
+export const SOCIAL_LINKS = [
+  { href: "https://www.linkedin.com/in/syed-abdullah-software-engineer/", label: "LinkedIn", icon: FaLinkedin },
+  { href: "https://github.com/SyedAbdullah58-dev", label: "GitHub", icon: FaGithub },
+  { href: "https://x.com/SyedAbd96331214", label: "X (Twitter)", icon: FaXTwitter },
+  { href: "https://www.instagram.com/syed_abdullah_sh/", label: "Instagram", icon: FaInstagram },
+];
 
-Let's connect to discuss how my skills and expertise can help drive your organization's success.`;
+export const FREELANCE_LINKS = [
+  {
+    href: "https://www.upwork.com/freelancers/~01b92bf0ea00b68dd5",
+    label: "Upwork",
+    icon: FaUpwork,
+    color: "text-green-500",
+    blurb: "Long-term or hourly contracts for backend, API and full-stack work.",
+  },
+  {
+    href: "https://www.fiverr.com/syed_abdulla?up_rollout=true",
+    label: "Fiverr",
+    icon: SiFiverr,
+    color: "text-emerald-400",
+    blurb: "Fixed-price gigs for web apps, REST APIs and bug fixes.",
+  },
+];
 
-export const ABOUT_TEXT = `I am Syed Abdullah, a passionate Software Engineer with a knack for problem-solving and strong communication skills. As a technology enthusiast, I am committed to continuous growth in the Software Development domain, always aiming to deliver quality work within deadlines. I thrive in environments that provide opportunities for mentorship and growth, and I'm always looking for ways to enhance my skills. Beyond work, I love meeting new people, socializing, staying fit, and consistently seeking ways to develop myself both personally and professionally.`;
+export const HERO_CONTENT = `Full-stack software engineer building scalable microservices and REST APIs with .NET Core and Java (Quarkus), and modern web and mobile frontends with Vue, React and Flutter. I also bring AI into real products and workflows using Claude and n8n automation, most recently building an AI-powered Time Off Assistant for our Employee Access Portal.`;
+
+export const ABOUT_TEXT = `I'm Syed Abdullah, a software engineer at Contour Software with 5+ years of experience across backend, web and mobile development. My day-to-day is designing REST APIs in a microservices architecture with .NET Core and Java/Quarkus, integrating with ERP systems and building Vue.js frontends, while working directly with clients to turn requirements into working software. Lately I've been focused on AI: using Claude to build smarter features, like a Time Off Assistant in our Employee Access Portal, and automating business workflows with n8n. I enjoy solving hard problems, learning from the people around me, and growing both as an engineer and as a person. Outside of work, you'll find me meeting new people and staying fit.`;
 
 export const EXPERIENCES = [
   {
     year: "Feb 2024 - Present",
     role: "Software Developer",
     company: "Contour Software",
-    description: `I have experience in developing and scaling robust REST APIs within a microservices architecture, ensuring secure systems and efficient inter-service communication. On the frontend, I work with Vue.js to build user interfaces, and I integrate with ERP systems via APIs. Additionally, I collaborate closely with clients to gather requirements and provide updates throughout the development process`,
-    technologies: [".Net Core", "React.js", "SQL Server", "Web API"],
+    description: [
+      "Develop and scale secure REST APIs within a microservices architecture, with efficient inter-service communication.",
+      "Build backend services in Java with Quarkus alongside .NET Core.",
+      "Developed an AI-powered Time Off Assistant for the Employee Access Portal using Claude.",
+      "Automate business workflows with n8n, connecting internal systems and AI steps.",
+      "Build user interfaces with Vue.js.",
+      "Integrate with ERP systems through their APIs.",
+      "Work directly with clients to gather requirements and report progress throughout development.",
+    ],
+    technologies: [".NET Core", "Java", "Quarkus", "Claude AI", "n8n", "Vue.js", "SQL Server", "Microservices"],
   },
   {
     year: "May 2022 - Feb 2024",
     role: "Junior Software Developer",
     company: "Contour Software",
-    description: `Worked on a complete revamp of the Employee Access Portal, improving its functionality, user experience, and security measures.\n- Developed RESTful APIs using .NET Core 6, adhering to clean architecture principles.\n- Designed and implemented a microservices architecture following the Gateway pattern, enabling modular and scalable application development.\n- Contributed to the database design efforts, ensuring efficient data storage and retrieval, and optimizing query performance.\n- Worked on a worker service for asynchronous processing, which reads the CSV files and sends its data to API for processing.`,
-    technologies: [ "Microsoft SQL Server",
-      "ASP.NET Core",
-      "Vue",
-      "REST APIs",
-      "Agile Methodologies",
+    description: [
+      "Worked on a complete revamp of the Employee Access Portal, improving functionality, user experience and security.",
+      "Developed RESTful APIs using .NET Core 6, following clean architecture principles.",
+      "Designed and implemented a microservices architecture using the API Gateway pattern for modular, scalable development.",
+      "Contributed to database design, optimizing data storage, retrieval and query performance.",
+      "Built a worker service for asynchronous processing that reads CSV files and sends their data to an API for processing.",
+    ],
+    technologies: [
       "C#",
-      "ASP.NET MVC",
+      "ASP.NET Core",
       "Entity Framework",
-      ".NET Framework",
-      ".NET Core"],
+      "SQL Server",
+      "Vue.js",
+      "REST APIs",
+      "ASP.NET MVC",
+      "Agile",
+    ],
   },
   {
-    year: "DEC 2021 - APR 2022",
+    year: "Dec 2021 - Apr 2022",
     role: "Trainee Software Developer",
     company: "Contour Software",
-    description: `Did the internship and completed the full stack training on Web Development`,
-    technologies: ["Java", "C#", "Springboot", ".Net core" ,"React"],
+    description: [
+      "Completed full-stack web development training covering Java/Spring Boot, C#/.NET Core and React.",
+    ],
+    technologies: ["Java", "Spring Boot", "C#", ".NET Core", "React"],
   },
   {
-    year: "JUN 2021 - NOV 2021",
+    year: "Jun 2021 - Nov 2021",
     role: "Flutter Developer",
     company: "Techorra",
-    description: `As a Flutter developer, I was responsible for building and maintaining cross-platform mobile applications. I collaborated with UI/UX designers to implement responsive and user-friendly interfaces, optimized app performance, and integrated third-party APIs for enhanced functionality. I also conducted thorough testing to ensure high-quality deliverables and worked with the team to resolve any issues or bugs efficiently.`,
-    technologies: ["Dart", "Flutter", "Firebase", "APIs"],
+    description: [
+      "Built and maintained cross-platform mobile apps with Flutter.",
+      "Worked with UI/UX designers to implement responsive, user-friendly interfaces.",
+      "Optimized app performance and integrated third-party APIs.",
+      "Tested features thoroughly and resolved bugs with the team.",
+    ],
+    technologies: ["Dart", "Flutter", "Firebase", "REST APIs"],
   },
 ];
 
+// Add `github` and/or `demo` URLs to a project to show link buttons on its card.
 export const PROJECTS = [
   {
     title: "Employee Access Portal",
     image: project1,
     description:
-      "This project is complete revamp of an old Employe Portal developed with cutting edge technology and latest architechture. Build with micorservices architechture utilizing gateway pattern",
-    technologies: [".Net Core", "Microservices", "React", "Vue.js", "SQL SERVER"],
+      "A complete revamp of a legacy employee portal, rebuilt on a microservices architecture. Independent .NET Core services handle areas like user management and notifications, with an Ocelot API Gateway routing client requests and RabbitMQ handling asynchronous messaging between services.",
+    technologies: [".NET Core", "C#", "Microservices", "Ocelot", "RabbitMQ", "Vue.js", "SQL Server"],
+    github: "",
+    demo: "",
   },
   {
     title: "Social Media App",
     image: project2,
     description:
-      "Built with Flutter, offers a seamless and engaging user experience. It features real-time messaging, media sharing, and personalized news feeds, all wrapped in a sleek and responsive design. The app leverages Flutter's cross-platform capabilities, ensuring consistent performance across both iOS and Android devices, while providing smooth animations, push notifications, and easy navigation for users to stay connected effortlessly.",
-    technologies: [ "Dart", "Flutter", "Firebase"],
+      "A cross-platform Flutter app for iOS and Android with real-time messaging, media sharing, personalized news feeds and push notifications, backed by Firebase.",
+    technologies: ["Dart", "Flutter", "Firebase"],
+    github: "",
+    demo: "",
   },
   {
     title: "React Jobs Portal",
     image: project3,
     description:
-      "Our Job Portal, developed with React, is a dynamic platform connecting job seekers with employers. It offers a user-friendly interface, allowing candidates to search, apply, and track job applications effortlessly. Employers can post jobs, review applications, and manage listings efficiently.",
-    technologies: ["HTML", "CSS", "REACT"],
-  },
-  {
-    title: "EAP Portal Microservices Architecture",
-    image: project4,
-    description:
-      "Our project, built using Microservices Architecture with Ocelot API Gateway, is designed to deliver a scalable and efficient system. Each service is independently developed, deployed, and maintained, allowing for modular functionality like user management, payment processing, and notifications. Ocelot acts as the API gateway, efficiently routing client requests to the appropriate microservice, ensuring secure and seamless communication.",
-    technologies: [".Net Core", "C#", "Microservices Architecture", "Rabbit MQ", "Ocelot"],
+      "A job board built with React where candidates can search, apply for and track jobs, and employers can post listings and review applications.",
+    technologies: ["React", "JavaScript", "HTML", "CSS"],
+    github: "",
+    demo: "",
   },
 ];
 
